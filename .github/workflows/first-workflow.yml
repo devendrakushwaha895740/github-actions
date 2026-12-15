@@ -8,4 +8,6 @@ jobs:
         run: echo "Hello this is first workflow in gihub action"
       - name: Bye Github Action
         run: echo "Bye gihub action"
+      - name: fail job Intentionally
+        run: exit 1
  
