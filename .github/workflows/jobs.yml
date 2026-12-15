@@ -18,6 +18,7 @@ jobs:
                
 
     validate-js:
+        if: ${{ github.event.workfow_run.conclusion == 'success'}}
         runs-on: Ubuntu-latest
         
         steps:
